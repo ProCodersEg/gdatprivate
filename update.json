@@ -1,16 +1,16 @@
 {
-  "versionCode": 364,
+  "versionCode": 369,
   "url": "https://play.google.com/store/apps/details?id=com.hamor_era_fishing_war_game",
   "isCancelable": true,
   "en": {
     "title": "New Update",
-    "message": "Attack other oceans and new weapons added with clean attack message real time",
+    "message": "New ocean themes and skins added and the skins store now open",
     "update": "Update",
     "later": "Later"
   },
   "ar": {
     "title": "اصدار جديد",
-    "message": "تم تشغيل متجر الاسلحه ب 7 صواريخ جديده و امكانية الهجوم المباشر على المحيطات",
+    "message": "خلفيات و ثيمات جديده للمحيط تم اضافتها مجانا فى الحدث , تم فتح متجر الثيمات",
     "update": "تحديث",
     "later": "لاحقاً"
   }
