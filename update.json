@@ -1,20 +1,17 @@
+
 {
   "versionCode": 380,
   "url": "https://play.google.com/store/apps/details?id=com.hamor_era_fishing_war_game",
   "isCancelable": true,
   "en": {
     "title": "New Update",
-    "message": "Enjoy the new chat improvements! You can now reply to messages by swiping them sideways and use fun new emojis.
-Meet the new Thief Crew and start stealing ships across the oceans!
-Network performance and connection stability have been improved.",
+    "message": "Enjoy the improved chat! Reply to messages by swiping them sideways and express yourself with fun new emojis.\nMeet the new Thief Crew and start stealing ships across the oceans!\nWe've also improved network performance and connection stability.",
     "update": "Update",
     "later": "Later"
   },
   "ar": {
-    "title": "اصدار جديد",
-    "message": "تم تحسين الدردشة بإضافة ميزات جديدة، مثل الرد على الرسائل عن طريق سحبها إلى الجانب وإضافة رموز تعبيرية ممتعة!
-تمت إضافة طاقم الحرامي الجديد لسرقة السفن من المحيطات.
-تم تحسين أداء الشبكات واستقرار الاتصال.",
+    "title": "إصدار جديد",
+    "message": "استمتع بتجربة الدردشة المحسّنة! يمكنك الآن الرد على الرسائل عن طريق سحبها جانبياً واستخدام رموز تعبيرية ممتعة.\nتعرّف على طاقم الحرامي الجديد وابدأ بسرقة السفن من المحيطات!\nكما تم تحسين أداء الشبكة واستقرار الاتصال.",
     "update": "تحديث",
     "later": "لاحقاً"
   }
