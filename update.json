@@ -1,17 +1,17 @@
 
 {
-  "versionCode": 384,
+  "versionCode": 399,
   "url": "https://play.google.com/store/apps/details?id=com.hamor_era_fishing_war_game",
   "isCancelable": false,
   "en": {
     "title": "New Update",
-    "message": "Improved chat with swipe-to-reply and new emojis!\nMeet the new Thief Crew and steal ships!\nBetter network performance and connection stability.",
+    "message": "New attack notifications now appear in players' oceans whenever someone attacks another player!\nIntroducing a new real-time global message banner.\nFixed an issue with ship market upgrades.",
     "update": "Update",
     "later": "Later"
   },
   "ar": {
-    "title": "إصدار جديد",
-    "message": "دردشة محسّنة مع الرد بالسحب ورموز تعبيرية جديدة!\nاكتشف طاقم الحرامي الجديد واسرق السفن!\nتحسين أداء الشبكة واستقرار الاتصال.",
+    "title": "تحديث جديد",
+    "message": "إضافة إشعارات هجوم جديدة تظهر في محيط اللاعبين عند مهاجمة لاعب آخر!\nإضافة شريط رسائل عالمي جديد يعمل في الوقت الفعلي.\nإصلاح مشكلة في تطويرات سوق السفن.",
     "update": "تحديث",
     "later": "لاحقاً"
   }
