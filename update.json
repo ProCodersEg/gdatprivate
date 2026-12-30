@@ -1,16 +1,17 @@
+
 {
-  "versionCode": 377,
+  "versionCode": 422,
   "url": "https://play.google.com/store/apps/details?id=com.hamor_era_fishing_war_game",
-  "isCancelable": true,
+  "isCancelable": false,
   "en": {
     "title": "New Update",
-    "message": "New ocean skins added",
+    "message": "New online multiplayer battle arena realesed ",
     "update": "Update",
     "later": "Later"
   },
   "ar": {
-    "title": "اصدار جديد",
-    "message": "ثيمات جديده للمحيط تم اضافتها",
+    "title": "تحديث جديد",
+    "message": "حبة مستودع اونلاين جديده تم اطلاقها",
     "update": "تحديث",
     "later": "لاحقاً"
   }
